@@ -1,0 +1,3 @@
+references/videos/*
+!references/videos/README.md
+references/boards/*/frames/

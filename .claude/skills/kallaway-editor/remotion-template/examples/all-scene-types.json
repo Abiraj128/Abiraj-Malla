@@ -1,0 +1,14 @@
+{"title":"all","fps":30,"speaker":{},"scenes":[
+{"type":"object","from":0,"to":2,"text":{"lines":["Here is the"],"emphasis":"real document"},"props":{"caption":"Signed contract"}},
+{"type":"phone","from":2,"to":4,"theme":"light","text":{"lines":["This format"],"emphasis":"goes viral"}},
+{"type":"orbit","from":4,"to":6,"text":{"lines":["Top creators"],"emphasis":"all do this"}},
+{"type":"listicle","from":6,"to":8,"theme":"light","text":{"lines":["Three things"],"emphasis":"you need"},"props":{"items":["Traffic","Funnels","Offers"],"active":2}},
+{"type":"script","from":8,"to":10,"text":{"lines":["Write your"],"emphasis":"hook first"},"props":{"lines":["Most people never sell","because they start with","traffic instead of offers"],"highlight":["offers"]}},
+{"type":"profile","from":10,"to":12,"theme":"light","text":{"lines":["Build a"],"emphasis":"personal brand"},"props":{"name":"Your Name","handle":"yourbrand","followers":270000}},
+{"type":"prompt","from":12,"to":14,"text":{"lines":["I asked"],"emphasis":"Claude this"},"props":{"prompt":"Write 5 hooks about offers"}},
+{"type":"selector","from":14,"to":16,"theme":"light","text":{"lines":["Pick"],"emphasis":"one offer"},"props":{"options":[{"label":"Coaching","icon":"user"},{"label":"Done for you","icon":"bolt"},{"label":"Course","icon":"play"}],"select":1,"selectAt":0.6}},
+{"type":"rings","from":16,"to":18,"text":{"lines":["Your inner"],"emphasis":"circle"}},
+{"type":"roadmap","from":18,"to":20,"theme":"light","text":{"lines":["The"],"emphasis":"story arc"},"props":{"steps":["Hook","Problem","Story","Payoff"],"reached":2}},
+{"type":"calendar","from":20,"to":22,"text":{"lines":["Post every"],"emphasis":"single day"}},
+{"type":"illustration","from":22,"to":24,"theme":"light","text":{"lines":["Know your"],"emphasis":"target"},"props":{"preset":"bullseye"}}
+]}

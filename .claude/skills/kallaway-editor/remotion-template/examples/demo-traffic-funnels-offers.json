@@ -1,0 +1,33 @@
+{
+  "title": "Demo — traffic, funnels, offers",
+  "fps": 30,
+  "speaker": {"focusX": 0.5},
+  "autoSfx": true,
+  "scenes": [
+    {"type": "funnel", "from": 0, "to": 3.2, "theme": "dark",
+     "text": {"lines": ["This business is"], "emphasis": "very simple"},
+     "props": {"labels": ["Traffic", "Funnels", "Offers"]}},
+    {"type": "users", "from": 3.2, "to": 6.4, "theme": "dark",
+     "text": {"lines": ["You need to"], "emphasis": "get customers"},
+     "props": {"center": true, "select": {"x": 700, "y": 600, "r": 170, "at": 1.4}, "buyer": "Buyer"}},
+    {"type": "aroll", "from": 6.4, "to": 8.2,
+     "text": {"lines": ["Offers are"], "emphasis": "a proposition"}},
+    {"type": "pipeline", "from": 8.2, "to": 11.5, "theme": "light",
+     "text": {"lines": ["I give you this,"], "emphasis": "you give me money"},
+     "props": {"direction": "horizontal",
+               "nodes": [{"kind": "user", "label": "You"}, {"kind": "user", "label": "Customer", "accent": true}],
+               "packets": [{"edge": 0, "icon": "edit", "offsetY": 70}, {"edge": 0, "icon": "money", "reverse": true, "delay": 0.6, "offsetY": -70}]}},
+    {"type": "pipeline", "from": 11.5, "to": 15.5, "theme": "light",
+     "text": {"lines": ["I run very"], "emphasis": "simple funnels"},
+     "props": {"nodes": [{"kind": "video", "label": "Video"}, {"kind": "button", "label": "Get the guide"}, {"icon": "mail", "label": "Email"}, {"icon": "money", "label": "Sale", "accent": true}]}},
+    {"type": "brain", "from": 15.5, "to": 18.5, "theme": "dark",
+     "text": {"lines": ["Always start"], "emphasis": "with the offer"},
+     "props": {"title": "Offer", "feed": true}},
+    {"type": "graph", "from": 18.5, "to": 21.5, "theme": "dark",
+     "text": {"lines": ["Then focus on"], "emphasis": "traffic"},
+     "props": {"number": 270000, "label": "followers in 9 months"}},
+    {"type": "cta", "from": 21.5, "to": 24, "theme": "dark",
+     "text": {"lines": ["Want my funnel?"], "emphasis": "Comment below"},
+     "props": {"word": "FUNNEL", "label": "Funnel Template"}}
+  ]
+}

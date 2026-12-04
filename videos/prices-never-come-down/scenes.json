@@ -1,0 +1,452 @@
+[
+ {
+  "vo": "Take your grocery cart from early 2020. Today, that exact same cart costs you about thirty percent more.",
+  "v": {
+   "type": "receipt",
+   "title": "SAME CART",
+   "rows": [
+    [
+     "2020",
+     "$100"
+    ],
+    [
+     "2026",
+     "$130"
+    ]
+   ],
+   "total": "+30%"
+  },
+  "start": 0
+ },
+ {
+  "vo": "And that extra thirty percent? It's not coming back. Not when inflation cools. Not when the news says prices are easing.",
+  "v": {
+   "type": "title",
+   "lines": [
+    "IT'S NOT",
+    "COMING BACK"
+   ],
+   "accent": 1
+  },
+  "start": 7.079184
+ },
+ {
+  "vo": "That's not a glitch. The system is built that way. So today: why prices only move in one direction, why that's on purpose, and what you can actually do about it.",
+  "v": {
+   "type": "mascot",
+   "mood": "shock",
+   "text": "Built that way?!"
+  },
+  "start": 14.706939
+ },
+ {
+  "vo": "Start with the phrase that tricks almost everyone. When the news says inflation is slowing, most people hear: prices are coming down. They're not.",
+  "v": {
+   "type": "title",
+   "lines": [
+    "INFLATION SLOWING",
+    "\u2260",
+    "PRICES FALLING"
+   ],
+   "accent": 2
+  },
+  "start": 25.547755
+ },
+ {
+  "vo": "Inflation is a speed, not a location. It tells you how fast prices are climbing, not where they are. Picture a car that slows from eighty to thirty. It's going slower, but it's still moving forward. It never backs up.",
+  "v": {
+   "type": "speedo",
+   "from": 80,
+   "to": 30,
+   "label": "INFLATION = SPEED"
+  },
+  "start": 35.500408
+ },
+ {
+  "vo": "Look at food. In 2022, grocery prices jumped eleven point four percent in a single year. By May 2026, that rate was down to two point seven. Great news, right?",
+  "v": {
+   "type": "bars",
+   "title": "Food price inflation",
+   "unit": "%",
+   "items": [
+    [
+     "2022",
+     11.4
+    ],
+    [
+     "May 2026",
+     2.7
+    ]
+   ]
+  },
+  "start": 49.789388
+ },
+ {
+  "vo": "Except two point seven percent is still up. It's up on top of the eleven, which was on top of everything before it. Economists call slower price growth disinflation. Prices actually falling is deflation, and that's the one you almost never get.",
+  "v": {
+   "type": "stairs",
+   "label": "Prices only step UP"
+  },
+  "start": 62.380408
+ },
+ {
+  "vo": "Add it all up, and by spring 2026, overall US consumer prices were about twenty-nine percent higher than right before the pandemic. That's from the government's own price index.",
+  "v": {
+   "type": "number",
+   "value": 29,
+   "prefix": "+",
+   "suffix": "%",
+   "label": "US prices vs. Feb 2020",
+   "note": "BLS CPI-U, Apr 2026"
+  },
+  "start": 78.262857
+ },
+ {
+  "vo": "So why don't prices drift back down once costs ease? Economists call it rockets and feathers. Prices shoot up like a rocket, and float down like a feather, if they come down at all.",
+  "v": {
+   "type": "rocket"
+  },
+  "start": 89.80898
+ },
+ {
+  "vo": "The Associated Press looked into this in July 2026, and the reasons are very human. First, stores don't like cutting prices on stock they bought when wholesale costs were high. They want to sell through it first.",
+  "v": {
+   "type": "list",
+   "title": "Why prices stick",
+   "items": [
+    "Stock bought at high cost"
+   ],
+   "n": 1
+  },
+  "start": 101.694694
+ },
+ {
+  "vo": "Second, and this one is on us: when shoppers see prices stop rising, they relax. They stop hunting for deals. And when nobody pushes, nobody has to cut.",
+  "v": {
+   "type": "list",
+   "title": "Why prices stick",
+   "items": [
+    "Stock bought at high cost",
+    "Shoppers stop pushing"
+   ],
+   "n": 2
+  },
+  "start": 114.938776
+ },
+ {
+  "vo": "Some items barely flinch. Coffee in US cities costs about fifty-four percent more than it did in 2019.",
+  "v": {
+   "type": "number",
+   "value": 54,
+   "prefix": "+",
+   "suffix": "%",
+   "label": "Coffee vs. 2019",
+   "note": "US city average, AP / BLS"
+  },
+  "start": 126.171429
+ },
+ {
+  "vo": "And there's a quieter version. Instead of raising the price, the pack gets smaller. One private tracker estimated that about forty-one dollars of a typical family's yearly grocery increase came from shrinking packages alone. It never shows up on the price tag.",
+  "v": {
+   "type": "shrink",
+   "label": "Same price. Less inside."
+  },
+  "start": 133.642449
+ },
+ {
+  "vo": "But here's the strange part. The same force that stops prices from falling also protects something you care about a lot. Your paycheck.",
+  "v": {
+   "type": "title",
+   "lines": [
+    "THE SAME FORCE",
+    "PROTECTS YOUR",
+    "PAYCHECK"
+   ],
+   "accent": 2
+  },
+  "start": 149.681633
+ },
+ {
+  "vo": "Think about the last time your boss cut your hourly pay. For most people, never. Companies almost never cut wages, even in a bad year. They'd rather freeze hiring, or lay people off.",
+  "v": {
+   "type": "mascot",
+   "mood": "think",
+   "text": "Pay cut? Never."
+  },
+  "start": 158.197551
+ },
+ {
+  "vo": "That's the same stickiness, pointed the other way. Prices hate going down. Pay hates going down too. And a business that can't cut wages can't easily cut prices either.",
+  "v": {
+   "type": "compare",
+   "left": [
+    "PRICES",
+    "won't fall"
+   ],
+   "right": [
+    "WAGES",
+    "won't fall"
+   ]
+  },
+  "start": 170.631837
+ },
+ {
+  "vo": "And pay has moved. According to Acosta Group, median full-time hourly earnings went from about twenty-four dollars in 2020 to nearly thirty-one dollars in early 2026. That's roughly twenty-nine percent.",
+  "v": {
+   "type": "bars",
+   "title": "Median hourly pay",
+   "unit": "$",
+   "items": [
+    [
+     "2020",
+     23.93
+    ],
+    [
+     "2026",
+     30.88
+    ]
+   ]
+  },
+  "start": 182.099592
+ },
+ {
+  "vo": "So on paper, the average worker roughly caught up. Prices up about twenty-nine. Pay up about twenty-nine.",
+  "v": {
+   "type": "compare",
+   "left": [
+    "PRICES",
+    "+29%"
+   ],
+   "right": [
+    "PAY",
+    "+29%"
+   ]
+  },
+  "start": 196.388571
+ },
+ {
+  "vo": "But averages hide the timing. Grocery prices spiked mostly from 2021 to 2023, and pay came later. For a couple of years, millions of people fell behind every single month. You don't get back the savings you burned to cover that gap.",
+  "v": {
+   "type": "gap",
+   "label": "The gap you paid for"
+  },
+  "start": 204.094694
+ },
+ {
+  "vo": "And if your raises were smaller than average, or you live on a fixed income, you never caught up at all. You're paying 2026 prices with something closer to 2020 money.",
+  "v": {
+   "type": "title",
+   "lines": [
+    "2026 PRICES",
+    "2020 MONEY"
+   ],
+   "accent": 0
+  },
+  "start": 220.604082
+ },
+ {
+  "vo": "Okay. So why doesn't the government just push prices back down? Because the cure is worse than the disease.",
+  "v": {
+   "type": "mascot",
+   "mood": "think",
+   "text": "Just lower them?"
+  },
+  "start": 231.053061
+ },
+ {
+  "vo": "The last time American prices fell hard was the Great Depression. Between 1929 and 1933, consumer prices dropped about twenty-five percent. Unemployment hit twenty-five percent too. One in four workers had no job.",
+  "v": {
+   "type": "compare",
+   "left": [
+    "PRICES",
+    "-25%"
+   ],
+   "right": [
+    "JOBLESS",
+    "25%"
+   ],
+   "title": "1929 - 1933"
+  },
+  "start": 238.28898
+ },
+ {
+  "vo": "When prices keep falling, people wait to buy, because it'll be cheaper next month. Businesses sell less, cut pay, lay people off, and those people buy even less. Falling prices sound like a gift. In practice, they're a trap.",
+  "v": {
+   "type": "cycle",
+   "items": [
+    "Wait to buy",
+    "Sales drop",
+    "Layoffs",
+    "Buy even less"
+   ]
+  },
+  "start": 254.014694
+ },
+ {
+  "vo": "That's why the Federal Reserve aims for prices to rise about two percent every year. On purpose. Not zero. Two.",
+  "v": {
+   "type": "number",
+   "value": 2,
+   "suffix": "%",
+   "label": "The Fed's target. Every year.",
+   "note": "On purpose"
+  },
+  "start": 269.740408
+ },
+ {
+  "vo": "Two percent sounds tiny. But at two percent a year, prices roughly double in about thirty-five years. The plan, by design, is a world where groceries cost twice as much by the time today's twenty-five-year-olds turn sixty.",
+  "v": {
+   "type": "number",
+   "value": 35,
+   "suffix": " yrs",
+   "label": "to double prices at 2%",
+   "note": "Rule of 72"
+  },
+  "start": 278.021224
+ },
+ {
+  "vo": "And right now, we're not even at two.",
+  "v": {
+   "type": "title",
+   "lines": [
+    "WE'RE NOT",
+    "EVEN AT 2%"
+   ],
+   "accent": 1
+  },
+  "start": 292.545306
+ },
+ {
+  "vo": "In 2026, inflation picked back up. Government data shows prices rose four point two percent in the year to May, and three point five percent in the year to June.",
+  "v": {
+   "type": "bars",
+   "title": "US inflation, 12 months",
+   "unit": "%",
+   "items": [
+    [
+     "Target",
+     2.0
+    ],
+    [
+     "May 2026",
+     4.2
+    ],
+    [
+     "Jun 2026",
+     3.5
+    ]
+   ]
+  },
+  "start": 295.053061
+ },
+ {
+  "vo": "In October alone, consumer prices climbed zero point four percent in a single month, more than economists expected.",
+  "v": {
+   "type": "number",
+   "value": 0.4,
+   "prefix": "+",
+   "suffix": "%",
+   "label": "in ONE month (Oct 2026)",
+   "note": "BLS"
+  },
+  "start": 305.893878
+ },
+ {
+  "vo": "Every one of those numbers is another click on the ratchet. Another step up the stairs. And these stairs don't come with a way down.",
+  "v": {
+   "type": "stairs",
+   "label": "No way down"
+  },
+  "start": 313.521633
+ },
+ {
+  "vo": "So if prices never come back down, what does that actually mean for you?",
+  "v": {
+   "type": "title",
+   "lines": [
+    "SO WHAT",
+    "DO YOU DO?"
+   ],
+   "accent": 1
+  },
+  "start": 321.567347
+ },
+ {
+  "vo": "It means the only real price cut you'll ever get is your income growing faster than your bills. That's the whole game. Here are three ways to play it.",
+  "v": {
+   "type": "mascot",
+   "mood": "happy",
+   "text": "Grow faster than the bill"
+  },
+  "start": 326.4
+ },
+ {
+  "vo": "One: measure your raise against inflation, not against zero. A three percent raise in a year when prices rose three and a half isn't a raise. It's a small pay cut. Know that number before your next review.",
+  "v": {
+   "type": "list",
+   "title": "3 moves",
+   "items": [
+    "Raise vs. inflation"
+   ],
+   "n": 1
+  },
+  "start": 335.56898
+ },
+ {
+  "vo": "Two: be the shopper who pushes. Compare the price per ounce, not per pack. Try the store brand. Watch for rollbacks. In July 2026, Walmart said it was cutting prices on ground beef, ice cream, chips and sodas. Stores do drop prices, when enough shoppers make them.",
+  "v": {
+   "type": "list",
+   "title": "3 moves",
+   "items": [
+    "Raise vs. inflation",
+    "Be the shopper who pushes"
+   ],
+   "n": 2
+  },
+  "start": 348.969796
+ },
+ {
+  "vo": "Three: don't let your savings sit still. Cash that earns nothing loses value every year prices rise. Find out what your savings actually earn, and whether that beats inflation. This isn't financial advice. It's just the math.",
+  "v": {
+   "type": "list",
+   "title": "3 moves",
+   "items": [
+    "Raise vs. inflation",
+    "Be the shopper who pushes",
+    "Make savings beat inflation"
+   ],
+   "n": 3
+  },
+  "start": 368.457143
+ },
+ {
+  "vo": "Remember that cart from 2020? It isn't getting cheaper. But you can make sure the money you bring to the checkout grows faster than the receipt.",
+  "v": {
+   "type": "receipt",
+   "title": "SAME CART",
+   "rows": [
+    [
+     "2020",
+     "$100"
+    ],
+    [
+     "2026",
+     "$130"
+    ],
+    [
+     "2061?",
+     "$260"
+    ]
+   ],
+   "total": "YOUR MOVE"
+  },
+  "start": 383.451429
+ },
+ {
+  "vo": "Want to see the next bill that could land on you? Watch our video on who really pays when the AI bubble pops. This is Hassless Content. See you there.",
+  "v": {
+   "type": "end"
+  },
+  "start": 391.653878
+ }
+]

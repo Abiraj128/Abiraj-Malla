@@ -488,7 +488,7 @@ _prev = None
 def sc_end(d, v, t, D, img):
     global _prev
     if _prev is None:
-        p = "/tmp/claude-0/s/104668250381/scratchpad/prev_thumb.jpg"
+        p = "" + os.path.join(HERE, "prev_thumb.jpg") + ""
         _prev = Image.open(p).convert("RGBA").resize((960, 540)) if os.path.exists(p) else Image.new("RGBA", (960, 540), (60, 60, 60, 255))
     pop_text(d, (W / 2, 120), "WATCH NEXT", 90, YEL, t, 0.1)
     p = eo(prog(t, 0.3, 0.6))

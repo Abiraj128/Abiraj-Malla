@@ -2,7 +2,18 @@
 
 Campaign: https://contentrewards.com/c/campaigns/e5d61c7a-cac2-4b6f-8788-bba763181301
 Pay: $1 per 1K views, $7.50 min, $75 max per clip. TikTok, Instagram, YouTube, X.
-No written content rules. Audience and captions are French.
+Brief: "ZK Lifestyle Content Requirements" (Google Doc shared to your Drive).
+
+## Rules (a clip that breaks any of these is not paid)
+
+- **Dedicated ZK account** (like @zkclip, @viedezk). Bio must contain `👻: zksursnap1`.
+- **Snapchat overlay on every video**: `overlay_snap.png` in this folder. The winning clips put it bottom-centre, about half the frame wide.
+- **Description, exactly**: `👻: zksursnap1 et #ZK #ZKLEGOAT #ZKBURST`
+- **Footage only from** the "CONTENU SNAP ZK" Drive folder or ZK's streams (zkgoat.net/stream).
+- **50%+ of views from France, 1%+ engagement** (100K views = 1K likes).
+- **Never make ZK or another creator look ridiculous.**
+- **Zero fake engagement**: no bots, bought views, boosts or liking from your own accounts. Breaking this gets you banned with no pay.
+- **After posting, submit the video on Whop → Content Rewards** (whop.com/burstclipping).
 
 ## What the top clips do (from the clips themselves, 9 Dec 2026)
 
@@ -27,12 +38,14 @@ Bold white text with a black outline in the top third for the first 2 seconds. N
 2. `⚠️ Message de ZK pour ceux qui veulent voler sa montre`
 3. `Il a la vraie Lambo, on lui offre le parfum 💀`
 4. `ZK montre la vue de son penthouse à 1M€ 😱`
-5. `Personne n'ose lui dire ça… sauf ZK 😂` (for any roast moment)
+5. `Personne n'ose lui dire ça… sauf ZK 😂` (ZK roasting something, never ZK being mocked)
 
 ## Captions to paste
 
-- TikTok: `Il pue ça grand-mère 😭🤣 👻: zklegoat1 #ZK #ZKLEGOAT #ZKBURST #fyp #pourtoi`
-- Instagram: `ZK n'a aucune pitié 😂 👻: zklegoat1 #ZK #ZKLEGOAT #ZKBURST #reels`
+Use the required description exactly, with an optional short line in front:
+
+- TikTok: `Il pue ça grand-mère 😭🤣 👻: zksursnap1 et #ZK #ZKLEGOAT #ZKBURST`
+- Instagram: `ZK reste ZK 😂 👻: zksursnap1 et #ZK #ZKLEGOAT #ZKBURST`
 
 ## Posting plan
 
